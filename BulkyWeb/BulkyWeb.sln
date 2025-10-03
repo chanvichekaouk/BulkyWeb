@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BulkyWeb", "BulkyWeb\BulkyWeb.csproj", "{16AAF377-C487-4A3E-9068-8FCA229A122A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16AAF377-C487-4A3E-9068-8FCA229A122A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16AAF377-C487-4A3E-9068-8FCA229A122A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16AAF377-C487-4A3E-9068-8FCA229A122A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16AAF377-C487-4A3E-9068-8FCA229A122A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3A485E54-EF30-4147-8B76-56C43602933A}
+	EndGlobalSection
+EndGlobal
